@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family Tree</title>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Noto+Sans+Tamil:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#34373b;--card:#23262a;--field:#1c1f22;--ink:#f3eee6;--soft:#b9b2a8;--line:#43474b;--green:#8fd184;--pink:#b83274;--blue:#2a6fc9;--wood:#d99a5b;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 "PT Sans","Noto Sans Tamil",system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+main{width:100%;max-width:480px;margin:auto;margin-top:0;padding:24px 16px}
+.art{height:224px;flex:none;opacity:.35;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 380'%3E%3Crect y='300' width='800' height='80' fill='%235a3b24'/%3E%3Cpath d='M243 306h155' stroke='%233f2816' stroke-width='2'/%3E%3Cpath d='M557 312h96' stroke='%233f2816' stroke-width='2'/%3E%3Cpath d='M378 318h197' stroke='%233f2816' stroke-width='2'/%3E%3Cpath d='M485 324h160' stroke='%233f2816' stroke-width='2'/%3E%3Cpath d='M594 330h88' stroke='%233f2816' stroke-width='2'/%3E%3Cpath d='M13 336h196' stroke='%233f2816' stroke-width='2'/%3E%3Cpath d='M480 342h113' stroke='%233f2816' stroke-width='2'/%3E%3Cpath d='M564 348h109' stroke='%233f2816' stroke-width='2'/%3E%3Cpath d='M196 354h171' stroke='%233f2816' stroke-width='2'/%3E%3Cpath d='M481 360h149' stroke='%233f2816' stroke-width='2'/%3E%3Cpath d='M562 366h140' stroke='%233f2816' stroke-width='2'/%3E%3Cpath d='M406 372h161' stroke='%233f2816' stroke-width='2'/%3E%3Cpath fill='%23e9e1d2' d='M630 200h110v100H630z'/%3E%3Cpath fill='%234e9a46' d='M615 205l70-62 70 62z'/%3E%3Cpath fill='%238a5a33' d='M672 250h28v50h-28z'/%3E%3Cpath d='M130 200L225 196L305 215L385 195' stroke='%23c89260' stroke-width='8' fill='none'/%3E%3Cg transform='translate%28130 250%29 scale%281.05%29' stroke='%23c89260' stroke-linecap='round' fill='none'%3E%3Cpath d='M0-72V-30M0-30L-20 14M0-30L20 14' stroke-width='18'/%3E%3Cpath d='M-38-55H38' stroke-width='13'/%3E%3Ccircle cy='-98' r='21' fill='%23d6a472' stroke='none'/%3E%3C/g%3E%3Cg transform='translate%28225 250%29 scale%281.15%29' stroke='%23c89260' stroke-linecap='round' fill='none'%3E%3Cpath d='M0-72V-30M0-30L-20 14M0-30L20 14' stroke-width='18'/%3E%3Cpath d='M-38-55H38' stroke-width='13'/%3E%3Ccircle cy='-98' r='21' fill='%23d6a472' stroke='none'/%3E%3C/g%3E%3Cg transform='translate%28305 250%29 scale%280.75%29' stroke='%23c89260' stroke-linecap='round' fill='none'%3E%3Cpath d='M0-72V-30M0-30L-20 14M0-30L20 14' stroke-width='18'/%3E%3Cpath d='M-38-55H38' stroke-width='13'/%3E%3Ccircle cy='-98' r='21' fill='%23d6a472' stroke='none'/%3E%3C/g%3E%3Cg transform='translate%28385 250%29 scale%280.9%29' stroke='%23c89260' stroke-linecap='round' fill='none'%3E%3Cpath d='M0-72V-30M0-30L-20 14M0-30L20 14' stroke-width='18'/%3E%3Cpath d='M-38-55H38' stroke-width='13'/%3E%3Ccircle cy='-98' r='21' fill='%23d6a472' stroke='none'/%3E%3C/g%3E%3Cg transform='translate%28110 258%29 rotate%28-3 40 40%29'%3E%3Crect width='82' height='82' rx='7' fill='%23d29a62' stroke='%238a5a33' stroke-width='3'/%3E%3Cpath d='M8 14q30-8 66 0M8 68q34 8 66 0' stroke='%23b9804b' fill='none'/%3E%3Ctext x='41' y='61' text-anchor='middle' font-family='Georgia%2Cserif' font-size='56' font-weight='bold' fill='%235c1f17'%3EF%3C/text%3E%3C/g%3E%3Cg transform='translate%28202 263%29 rotate%282 40 40%29'%3E%3Crect width='82' height='82' rx='7' fill='%23d29a62' stroke='%238a5a33' stroke-width='3'/%3E%3Cpath d='M8 14q30-8 66 0M8 68q34 8 66 0' stroke='%23b9804b' fill='none'/%3E%3Ctext x='41' y='61' text-anchor='middle' font-family='Georgia%2Cserif' font-size='56' font-weight='bold' fill='%235c1f17'%3EA%3C/text%3E%3C/g%3E%3Cg transform='translate%28294 256%29 rotate%28-1 40 40%29'%3E%3Crect width='82' height='82' rx='7' fill='%23d29a62' stroke='%238a5a33' stroke-width='3'/%3E%3Cpath d='M8 14q30-8 66 0M8 68q34 8 66 0' stroke='%23b9804b' fill='none'/%3E%3Ctext x='41' y='61' text-anchor='middle' font-family='Georgia%2Cserif' font-size='56' font-weight='bold' fill='%235c1f17'%3EM%3C/text%3E%3C/g%3E%3Cg transform='translate%28386 262%29 rotate%283 40 40%29'%3E%3Crect width='82' height='82' rx='7' fill='%23d29a62' stroke='%238a5a33' stroke-width='3'/%3E%3Cpath d='M8 14q30-8 66 0M8 68q34 8 66 0' stroke='%23b9804b' fill='none'/%3E%3Ctext x='41' y='61' text-anchor='middle' font-family='Georgia%2Cserif' font-size='56' font-weight='bold' fill='%235c1f17'%3EI%3C/text%3E%3C/g%3E%3Cg transform='translate%28478 258%29 rotate%28-2 40 40%29'%3E%3Crect width='82' height='82' rx='7' fill='%23d29a62' stroke='%238a5a33' stroke-width='3'/%3E%3Cpath d='M8 14q30-8 66 0M8 68q34 8 66 0' stroke='%23b9804b' fill='none'/%3E%3Ctext x='41' y='61' text-anchor='middle' font-family='Georgia%2Cserif' font-size='56' font-weight='bold' fill='%235c1f17'%3EL%3C/text%3E%3C/g%3E%3Cg transform='translate%28570 264%29 rotate%282 40 40%29'%3E%3Crect width='82' height='82' rx='7' fill='%23d29a62' stroke='%238a5a33' stroke-width='3'/%3E%3Cpath d='M8 14q30-8 66 0M8 68q34 8 66 0' stroke='%23b9804b' fill='none'/%3E%3Ctext x='41' y='61' text-anchor='middle' font-family='Georgia%2Cserif' font-size='56' font-weight='bold' fill='%235c1f17'%3EY%3C/text%3E%3C/g%3E%3C/svg%3E") center bottom/contain no-repeat}
+[hidden]{display:none!important}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;margin-top:16px;box-shadow:0 8px 24px #0004}
+h1{font-size:18px;line-height:24px;color:var(--wood);margin-top:12px}
+h1 b{color:var(--green)}h1 span{color:var(--ink)}
+.hero h1{font-size:28px;line-height:36px;text-align:center}.hero h1 b{display:block}
+.badge{display:flex;width:max-content;margin:40px auto 0;gap:8px;align-items:center;background:var(--card);border-radius:99px;padding:8px 18px;color:var(--wood);font-weight:700;font-size:13px}
+input,select,button{font:inherit;color:var(--ink)}
+input,select{width:100%;min-height:48px;background:var(--field);border:1px solid var(--line);border-radius:14px;padding:10px 16px}
+button,.btn{min-height:48px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 16px;font-weight:700;font-size:13px;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--wood)}
+.go{background:var(--green);border-color:var(--green);color:#10210d}
+.mo{background:var(--pink);border-color:var(--pink);color:#fff}.fa{background:var(--blue);border-color:var(--blue);color:#fff}
+label{display:block;font-weight:700;font-size:13px;margin-top:16px}
+label input,label select{margin-top:4px;font-weight:400;font-size:15px}
+.hint{color:var(--soft);font-size:13px;font-weight:400}
+.err{color:#ff8a8a;font-size:13px;margin-top:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.bar{display:flex;justify-content:space-between;align-items:center}.bar small{color:var(--wood);font-weight:700}
+.tabs{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:18px;padding:4px}.tabs button{border:0}
+.check{display:flex;gap:8px;align-items:center;min-height:48px}.check input{width:20px;min-height:20px}
+.wide{width:100%;margin-top:16px}
+.photo{display:flex;gap:8px;align-items:center}.photo label{margin:0}
+.av{width:64px;height:64px;border-radius:50%;border:2px solid var(--wood);object-fit:cover;display:grid;place-items:center;font:700 22px "PT Sans";background:var(--field);flex:none}
+.av.mo{border-color:#ff8cc0}.av.fa{border-color:#8cc0ff}
+fieldset{border:0;margin-top:16px}legend{font-weight:700;font-size:13px}
+fieldset button{opacity:.65}fieldset button[aria-pressed=true]{opacity:1;outline:2px solid #fff}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.chips button{min-height:26px;padding:2px 10px;border-radius:99px;font-weight:400}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}.filters button{border-radius:99px}
+.filters [aria-pressed=true]{outline:2px solid #fff}
+.row{display:flex;gap:8px;margin-top:16px}.row input{flex:1;min-width:0}
+#leafName{border-color:var(--green);border-radius:24px 6px}
+.link{background:none;border:0;color:var(--green);padding:0}
+#treeBox{overflow-x:auto;padding:16px}
+#tree{position:relative;width:max-content;min-width:100%}
+#tree svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.gen{display:flex;justify-content:center;gap:32px;margin-bottom:36px}.gen:last-of-type{margin-bottom:0}
+.unit{display:flex;gap:24px}
+.leaf{position:relative;z-index:1;min-width:90px;height:56px;border-radius:24px 6px;line-height:1.2;background:var(--green);border-color:var(--green);color:#10210d}
+.leaf.mo{background:var(--pink);color:#fff}.leaf.fa{background:var(--blue);color:#fff}
+.leaf small{display:block;font-weight:400}.leaf.me{outline:2px solid var(--wood);outline-offset:2px}
+.head{display:flex;gap:16px;align-items:center}.head h2{font-size:18px}
+.tag{display:inline-block;background:var(--field);border-radius:99px;padding:2px 10px;font-size:12px;margin-right:4px}
+.box{border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:16px;background:#ffffff08}
+.box dt{font-size:12px;color:var(--soft)}
+dl.list div{display:flex;justify-content:space-between;gap:16px}dl.list dt{color:var(--soft)}dl.list dd{text-align:right}
+a{color:var(--green);text-decoration:none;font-weight:700}
+.del{background:#6b0008;border-color:#ff8a8a}
+#results{display:grid;gap:16px}#results .card{margin:0}
+#toast{position:fixed;left:16px;right:16px;bottom:16px;max-width:448px;margin:auto;background:var(--card);border:2px solid var(--green);border-radius:14px;padding:12px 16px;z-index:9}
+#toast.bad{border-color:#ff8a8a}
+@media(min-width:900px){main.wideview{max-width:960px}#results{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main id="main">
+<section id="login" class="hero">
+  <p class="badge">🌿 Family Tree</p>
+  <h1><b>குடும்பம் ஒரு கோவில்</b>– One family, many branches, <span>one root</span></h1>
+  <form class="card" id="loginForm">
+    <div class="tabs"><button type="button" class="go" id="tabIn">Log in</button><button type="button" id="tabUp">Create account</button></div>
+    <label>Username or Gmail<input id="user" autocapitalize="off" autocomplete="username" placeholder="👤 karthik.raja@gmail.com" required></label>
+    <p class="hint">Always saved in lowercase</p>
+    <label>Password<input id="pass" type="password" minlength="6" placeholder="🔒 Enter your password" required></label>
+    <label class="check"><input type="checkbox" id="show">Show password</label>
+    <p class="err" id="loginErr" role="alert"></p>
+    <button class="go wide" id="loginBtn">Log in →</button>
+  </form>
+</section>
+
+<section id="add" hidden>
+  <div class="bar"><button data-go="home">← Family Tree</button><small>Add family member</small></div>
+  <h1 class="tag-line"></h1>
+  <form class="card" id="person" novalidate>
+    <div class="bar"><div><h2 id="addTitle">Add person</h2><p class="hint">Store one family member<br>at a time.</p></div>
+      <div class="photo"><img class="av" id="preview" alt="Photo preview"><div><label class="btn">Photo<input id="file" type="file" accept="image/*" hidden></label><br><button type="button" class="link" id="noPhoto" style="color:#ff8a8a">Remove</button></div></div></div>
+    <label>Name<input name="name" maxlength="60"></label>
+    <label>What you call them<input name="callName" maxlength="40" placeholder="Anna, Akka, Paati"></label>
+    <label>Relation to you<select name="relation"></select></label>
+    <fieldset><legend>Family side</legend><div class="two"><button type="button" class="mo" data-side="Mother side">Mother side</button><button type="button" class="fa" data-side="Father side">Father side</button></div></fieldset>
+    <label>Phone number<input name="phone" inputmode="numeric" maxlength="10"></label>
+    <label>Place<input name="place" maxlength="80"></label>
+    <label>Mother’s name<input name="mother" maxlength="60" autocomplete="off"></label><div class="chips" data-for="mother"></div>
+    <label>Father’s name<input name="father" maxlength="60" autocomplete="off"></label><div class="chips" data-for="father"></div>
+    <p class="err" id="formErr" role="alert"></p>
+    <div class="row"><button class="go" id="saveBtn" style="flex:1">✓ Save person</button><button type="button" id="clear">Clear</button></div>
+  </form>
+</section>
+
+<section id="home" hidden>
+  <div class="card" style="margin:0">
+    <h1 class="tag-line" style="margin:0"></h1>
+    <button id="logout" class="wide" style="width:auto">⎋ Log out</button>
+    <div class="row"><input id="search" placeholder="🔍 Search family members..." aria-label="Search family members"></div>
+    <form class="row" id="quick"><input id="leafName" placeholder="Type a name on the leaf" aria-label="Type a name on the leaf" required><button class="go">+ Add</button></form>
+    <div class="filters" data-filters></div>
+    <button class="link" data-go="list" style="display:block;margin-left:auto">View list →</button>
+  </div>
+  <div class="card" id="treeBox"><div id="tree"></div></div>
+</section>
+
+<section id="detail" hidden></section>
+
+<section id="list" hidden>
+  <div class="card" style="margin:0">
+    <button data-go="home">← Family Tree</button>
+    <h1 class="tag-line"></h1>
+    <div class="row"><input id="find" placeholder="🔍 Filter by name, call name, or place..." aria-label="Filter"></div>
+    <div class="filters" data-filters></div>
+  </div>
+  <div id="results" style="margin-top:24px"></div>
+</section>
+</main>
+<div class="art" aria-hidden="true"></div>
+<div id="toast" role="status" hidden></div>
+
+<script>
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzKNX7c94C_ZPa3jfXXIkjrGAP4-cjRmAE3ekL_4LLderOX6ZADk-7SE4gSKbKZUo83/exec";
+const $ = id => document.getElementById(id);
+const form = $("person"), F = form.elements;
+const FIELDS = ["name","callName","relation","side","phone","place","mother","father"];
+let people = [], user = "", creating = false, side = "", filter = "", editing = null, photo = "", newPhoto = false, current = null;
+
+const esc = t => String(t || "").replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+const same = (a, b) => !!a && !!b && a.trim().toLowerCase() === b.trim().toLowerCase();
+const byName = n => people.find(p => same(p.name, n));
+const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } };
+const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { toast("This browser could not save the data.", true); } };
+const persist = () => write("family:" + user, people);
+const cls = p => p.side === "Mother side" ? "mo" : p.side === "Father side" ? "fa" : "";
+const avatar = p => p.photo ? `<img class="av ${cls(p)}" src="${esc(p.photo)}" alt="">` : `<span class="av ${cls(p)}">${esc(p.name[0])}</span>`;
+
+// Sample family shown in the Figma design (kept in this browser only, never sent to the sheet)
+const SAMPLE = [
+  ["Sundaramoorthy","Thatha","Grandfather","Mother side","9443100001","Madurai"],
+  ["Meenakshi Sundaram","Paati","Grandmother","Mother side","9443112233","Madurai"],
+  ["Natarajan","Thatha","Grandfather","Father side","9442199887","Tiruchirappalli"],
+  ["Lakshmi","Paati","Grandmother","Father side","9442100002","Tiruchirappalli"],
+  ["Anitha Selvi","Amma (அம்மா)","Mother","Mother side","9840123456","Madurai, Tamil Nadu","Meenakshi Sundaram","Sundaramoorthy"],
+  ["Rajan Pillai","Appa","Father","Father side","9842255667","Coimbatore","Lakshmi","Natarajan"],
+  ["Karthik Raja","Anna","Elder brother","","9840100003","Madurai","Anitha Selvi","Rajan Pillai"],
+  ["Arjun Raja","Me","Me","","9840100004","Madurai","Anitha Selvi","Rajan Pillai"],
+  ["Kavitha Devi","Thangai","Younger sister","","9840100005","Madurai","Anitha Selvi","Rajan Pillai"]
+].map((r, i) => ({ id: "s" + i, ...Object.fromEntries(FIELDS.map((k, j) => [k, r[[0,1,2,3,4,5,6,7][j]] || ""])) }));
+
+function toast(msg, bad) {
+  const t = $("toast");
+  t.textContent = msg; t.className = bad ? "bad" : ""; t.hidden = false;
+  clearTimeout(toast.timer); toast.timer = setTimeout(() => t.hidden = true, 6000);
+}
+function showSuccess() { toast("Saved. Sent to Google Sheets."); }
+function showError() { toast("Saved in this browser, but not sent to Google Sheets. Check your connection, then edit and save again.", true); }
+
+function show(view) {
+  if (!user) view = "login";
+  for (const s of $("main").children) s.hidden = s.id !== view;
+  $("main").className = view === "list" || view === "home" ? "wideview" : "";
+  document.querySelectorAll("[data-filters] button").forEach(b => b.setAttribute("aria-pressed", b.dataset.f === side));
+  if (view === "home") drawTree();
+  if (view === "list") drawList();
+  scrollTo(0, 0);
+}
+
+/* ---------- Tree ---------- */
+const parents = p => [byName(p.mother), byName(p.father)].filter(x => x && x !== p);
+function drawTree() {
+  const shown = people.filter(p => !side || p.side === side || p.relation === "Me");
+  const gen = new Map(shown.map(p => [p, 0]));
+  const couples = shown.map(parents).filter(a => a.length === 2 && a.every(x => gen.has(x)));
+  for (let n = 0; n < 12; n++) {
+    shown.forEach(p => parents(p).forEach(q => { if (gen.has(q)) gen.set(p, Math.max(gen.get(p), gen.get(q) + 1)); }));
+    couples.forEach(c => { const g = Math.max(...c.map(x => gen.get(x))); c.forEach(x => gen.set(x, g)); });
+  }
+  const tree = $("tree"), nodes = new Map(), done = new Set();
+  tree.innerHTML = shown.length ? "" : '<p class="hint">No one here yet. Type a name on the leaf to start.</p>';
+  [...new Set(gen.values())].sort((a, b) => a - b).forEach(level => {
+    const row = document.createElement("div"); row.className = "gen";
+    shown.filter(p => gen.get(p) === level).forEach(p => {
+      if (done.has(p)) return;
+      const unit = document.createElement("div"); unit.className = "unit";
+      const mates = couples.filter(c => c.includes(p)).flat();
+      [...new Set([p, ...mates])].filter(x => !done.has(x)).forEach(x => {
+        done.add(x);
+        const b = document.createElement("button");
+        b.className = "leaf " + cls(x) + (x.relation === "Me" ? " me" : "");
+        b.innerHTML = `${esc(x.name.split(" ")[0])}<small>${esc(x.callName || x.relation)}</small>`;
+        b.onclick = () => openDetail(x);
+        nodes.set(x, b); unit.append(b);
+      });
+      row.append(unit);
+    });
+    tree.append(row);
+  });
+  // Branch lines
+  const box = tree.getBoundingClientRect(), at = e => {
+    const r = e.getBoundingClientRect();
+    return { x: r.left - box.left + r.width / 2, l: r.left - box.left, r: r.right - box.left, t: r.top - box.top, b: r.bottom - box.top };
+  };
+  let d = "";
+  shown.forEach(p => {
+    const ps = parents(p).filter(q => nodes.has(q)).map(q => at(nodes.get(q)));
+    if (!ps.length) return;
+    const c = at(nodes.get(p)), x = ps.reduce((s, q) => s + q.x, 0) / ps.length;
+    let y = ps[0].t + 28;
+    if (ps.length === 2) { const [a, b] = ps.sort((m, n) => m.x - n.x); d += `M${a.r} ${y}H${b.l}`; } else y = ps[0].b;
+    d += `M${x} ${y}V${c.t - 16}H${c.x}V${c.t}`;
+  });
+  tree.insertAdjacentHTML("afterbegin", `<svg><path d="${d}" fill="none" stroke="#d99a5b" stroke-width="3"/></svg>`);
+}
+
+/* ---------- Results and details ---------- */
+const siblings = p => people.filter(x => x !== p && (same(x.mother, p.mother) || same(x.father, p.father)));
+function drawList() {
+  const q = filter.trim().toLowerCase();
+  const found = people.filter(p => (!side || p.side === side) && [p.name, p.callName, p.place, p.phone].join(" ").toLowerCase().includes(q));
+  $("results").innerHTML = found.length ? "" : '<p class="card">No one matches.</p>';
+  found.forEach(p => {
+    const el = document.createElement("article"); el.className = "card";
+    el.innerHTML = `<div class="head">${avatar(p)}<div><h2>${esc(p.name)}</h2><span class="tag">${esc([p.relation, p.callName].filter(Boolean).join(" • "))}</span>${p.side ? `<span class="tag ${cls(p)}">${esc(p.side)}</span>` : ""}</div></div>
+      <dl class="list" style="margin:16px 0">
+      <div><dt>Phone</dt><dd><a href="tel:${esc(p.phone)}">${esc(p.phone)}</a></dd></div>
+      <div><dt>Place</dt><dd>${esc(p.place) || "—"}</dd></div>
+      <div><dt>Parents</dt><dd>${esc([p.mother, p.father].filter(Boolean).join(" & ")) || "—"}</dd></div>
+      <div><dt>Siblings</dt><dd>${esc(siblings(p).map(x => x.name.split(" ")[0]).join(", ")) || "—"}</dd></div></dl>
+      <button class="link">View full profile →</button>`;
+    el.querySelector("button").onclick = () => openDetail(p);
+    $("results").append(el);
+  });
+}
+function openDetail(p) {
+  current = p;
+  const box = (t, v) => `<dl class="box"><dt>${t}</dt><dd>${v || "—"}</dd></dl>`;
+  $("detail").innerHTML = `<div class="bar"><button id="back">← Back to tree</button><small>Person details</small></div><h1 class="tag-line">${tagline}</h1>
+    <div class="card"><div class="head">${avatar(p)}<div><h2>${esc(p.name)}</h2><span class="tag">${esc(p.relation)}</span>${p.side ? `<span class="tag ${cls(p)}">${esc(p.side)}</span>` : ""}</div></div>
+    ${box("What you call them", esc(p.callName))}
+    ${box("Phone number", `<a href="tel:${esc(p.phone)}">📞 ${esc(p.phone)}</a>`)}
+    ${box("Place", esc(p.place))}${box("Mother", esc(p.mother))}${box("Father", esc(p.father))}
+    ${box("Brothers and sisters", esc(siblings(p).map(x => `${x.name} (${x.relation})`).join(", ")))}
+    <p style="margin-top:24px;font-weight:700">Add connected family</p>
+    <div class="two"><button data-add="child">+ Child</button><button data-add="mother">+ Mother</button><button data-add="father">+ Father</button><button data-add="sib">+ Brother/Sister</button></div>
+    <div class="two" style="margin-top:24px"><button class="go" id="edit">✎ Edit</button><button class="del" id="del">🗑 Delete</button></div></div>`;
+  $("back").onclick = () => show("home");
+  $("edit").onclick = () => openForm(p, p);
+  $("del").onclick = e => {
+    if (e.target.textContent !== "Tap again to confirm") { e.target.textContent = "Tap again to confirm"; return; }
+    people = people.filter(x => x !== p); persist(); show("home");
+    toast("Deleted from this browser. The Google Sheet keeps its earlier rows.");
+  };
+  $("detail").querySelectorAll("[data-add]").forEach(b => b.onclick = () => {
+    const k = b.dataset.add;
+    if (k === "sib") openForm({ mother: p.mother, father: p.father, side: p.side });
+    else if (k === "child") openForm({ [/mother|sister|aunt|niece/i.test(p.relation) ? "mother" : "father"]: p.name });
+    else openForm({ name: p[k], side: p.side }, null, { child: p, key: k });
+  });
+  show("detail");
+}
+
+/* ---------- Form ---------- */
+let linkTo = null;
+function setSide(v) {
+  form.dataset.side = v;
+  form.querySelectorAll("[data-side]").forEach(b => b.setAttribute("aria-pressed", b.dataset.side === v));
+}
+function setPhoto(v) { photo = v; $("preview").src = v || "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'/>"; }
+function chips() {
+  form.querySelectorAll(".chips").forEach(c => {
+    const k = c.dataset.for, typed = F[k].value.toLowerCase();
+    const names = people.filter(p => (k === "mother" ? /mother|aunt|sister|wife/i : /father|uncle|brother|husband/i).test(p.relation) && p.name.toLowerCase().includes(typed)).slice(0, 3);
+    c.innerHTML = names.length ? '<span class="hint">Suggestions:</span>' : "";
+    names.forEach(p => {
+      const b = document.createElement("button"); b.type = "button"; b.textContent = p.name;
+      b.onclick = () => { F[k].value = p.name; chips(); };
+      c.append(b);
+    });
+  });
+}
+function openForm(values = {}, edit = null, link = null) {
+  editing = edit; linkTo = link; newPhoto = false;
+  form.reset(); $("file").value = ""; $("formErr").textContent = "";
+  ["name","callName","relation","phone","place","mother","father"].forEach(k => F[k].value = values[k] || "");
+  setSide(values.side || ""); setPhoto(values.photo || "");
+  $("addTitle").textContent = edit ? "Edit person" : "Add person";
+  chips(); show("add");
+}
+
+form.addEventListener("submit", event => {
+  event.preventDefault();
+  const data = {};
+  FIELDS.forEach(k => data[k] = k === "side" ? form.dataset.side : F[k].value.trim());
+  const problem = !data.name ? "Enter a name."
+    : !data.relation ? "Choose the relation to you."
+    : data.relation !== "Me" && !data.side ? "Choose Mother side or Father side."
+    : !/^[0-9]{10}$/.test(data.phone) ? "Phone number must be exactly 10 digits."
+    : people.some(p => p !== editing && same(p.name, data.name)) ? "That name is already saved. Add an initial or surname." : "";
+  $("formErr").textContent = problem;
+  if (problem) return;
+
+  // Keep parent links when someone is renamed
+  if (editing) people.forEach(p => ["mother","father"].forEach(k => { if (same(p[k], editing.name)) p[k] = data.name; }));
+  const person = editing ? Object.assign(editing, data, { photo }) : { id: Date.now(), ...data, photo };
+  if (!editing) people.push(person);
+  if (linkTo) linkTo.child[linkTo.key] = person.name;
+  persist();
+
+  const send = { ...data };
+  if (photo && (newPhoto || !editing)) send.photo = photo;
+  const url = SCRIPT_URL + "?" + new URLSearchParams(send);
+  toast("Sending…");
+  fetch(url, { method: "GET", mode: "no-cors" })
+    .then(() => showSuccess())
+    .catch(() => showError());
+  openDetail(person);
+});
+
+$("file").onchange = async () => {
+  const file = $("file").files[0];
+  if (!file) return;
+  try {
+    const img = await createImageBitmap(file), n = Math.min(img.width, img.height), c = document.createElement("canvas");
+    c.width = c.height = 96; // small enough to travel in the URL
+    c.getContext("2d").drawImage(img, (img.width - n) / 2, (img.height - n) / 2, n, n, 0, 0, 96, 96);
+    setPhoto(c.toDataURL("image/jpeg", .6)); newPhoto = true;
+  } catch (e) { $("formErr").textContent = "That photo could not be read. Try a JPG or PNG."; }
+};
+$("noPhoto").onclick = () => { setPhoto(""); $("file").value = ""; };
+$("clear").onclick = () => openForm();
+F.phone.oninput = () => F.phone.value = F.phone.value.replace(/\D/g, "");
+F.mother.oninput = F.father.oninput = chips;
+form.querySelectorAll("[data-side]").forEach(b => b.onclick = () => setSide(b.dataset.side));
+
+/* ---------- Login (this browser only) ---------- */
+function mode(up) {
+  creating = up;
+  $("tabUp").className = up ? "go" : ""; $("tabIn").className = up ? "" : "go";
+  $("loginBtn").textContent = up ? "Create account →" : "Log in →"; $("loginErr").textContent = "";
+}
+async function hash(text) {
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(d)].map(x => x.toString(16).padStart(2, "0")).join("");
+}
+$("loginForm").onsubmit = async e => {
+  e.preventDefault();
+  const name = $("user").value.trim().toLowerCase(), accounts = read("familyAccounts", {});
+  const has = Object.hasOwn(accounts, name);
+  if (creating && has) return $("loginErr").textContent = "That account already exists. Tap Log in.";
+  if (!creating && !has) return $("loginErr").textContent = "No such account. Tap Create account.";
+  const salt = creating ? String(Math.random()) : accounts[name].salt, h = await hash(salt + $("pass").value);
+  if (creating) { accounts[name] = { salt, hash: h }; write("familyAccounts", accounts); }
+  else if (h !== accounts[name].hash) return $("loginErr").textContent = "Wrong password.";
+  user = name;
+  people = read("family:" + user, null) || structuredClone(SAMPLE);
+  $("loginForm").reset(); $("pass").type = "password"; mode(false); show("home");
+};
+$("tabIn").onclick = () => mode(false);
+$("tabUp").onclick = () => mode(true);
+$("show").onchange = () => $("pass").type = $("show").checked ? "text" : "password";
+$("user").oninput = () => $("user").value = $("user").value.toLowerCase();
+$("logout").onclick = () => { user = ""; people = []; side = filter = ""; $("search").value = $("find").value = ""; show("login"); };
+
+/* ---------- Navigation ---------- */
+const tagline = "<b>குடும்பம் ஒரு கோவில்</b> – One family, many branches, <span>one root</span>";
+document.querySelectorAll(".tag-line").forEach(h => h.innerHTML = tagline);
+F.relation.innerHTML = '<option value="">Choose</option>' + ["Me","Mother","Father","Elder brother","Younger brother","Elder sister","Younger sister","Son","Daughter","Grandmother","Grandfather","Uncle","Aunt","Cousin","Other"].map(r => `<option>${r}</option>`).join("");
+document.querySelectorAll("[data-filters]").forEach(g => [["","Whole family tree","go"],["Mother side","Mother side","mo"],["Father side","Father side","fa"]].forEach(([v, t, c]) => {
+  const b = document.createElement("button"); b.type = "button"; b.dataset.f = v; b.textContent = t; b.className = c;
+  b.onclick = () => { side = v; show(g.closest("section").id); };
+  g.append(b);
+}));
+document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => show(b.dataset.go));
+$("search").oninput = () => { filter = $("find").value = $("search").value; if (filter) { show("list"); $("find").focus(); } };
+$("find").oninput = () => { filter = $("find").value; drawList(); };
+$("quick").onsubmit = e => { e.preventDefault(); const name = $("leafName").value.trim(); e.target.reset(); openForm({ name }); };
+window.onresize = () => { if (!$("home").hidden) drawTree(); };
+show("login");
+</script>
+</body>
+</html>
